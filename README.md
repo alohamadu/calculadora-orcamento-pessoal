@@ -89,7 +89,8 @@ export default DiarioDeGratidao;
 
 ---
 
-## 👩‍💻 Autora
+
+## Autora
 **Maria Eduarda Borges**  
 - [LinkedIn](https://www.linkedin.com/in/maria-eduarda-borges-2866a637a/)  
 - [GitHub](https://github.com/alohamadu)
